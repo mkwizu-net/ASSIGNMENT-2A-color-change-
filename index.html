@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Color Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<script src="script.js"></script>
+
+    <!-- Navigation Bar -->
+    
+        <h1>Color Change</h1>
+    
+
+    <!-- Main Content -->
+    <div class="container">
+        <button class="btn brown" onclick="setColor('brown')">Brown</button>
+        <button class="btn blue" onclick="setColor('blue')">Blue</button>
+        <button class="btn purple" onclick="setColor('purple')">Purple</button>
+        <button class="btn random" onclick="randomColor()">Random</button>
+    </div>
+ <script>
+        function setColor(color) {
+            document.body.style.backgroundColor = color;
+        }
+
+        function randomColor() {
+            const colors = ['brown', 'blue', 'purple'];
+            const randomIndex = Math.floor(Math.random() * colors.length);
+            document.body.style.backgroundColor = colors[randomIndex];
+        }
+    </script>
+</div>
+
+</body>
+</html>

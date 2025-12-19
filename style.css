@@ -1,0 +1,67 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body {
+    background-color: #a52a2a;
+    min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #1f2a37;
+    padding: 20px;
+    text-align: center;
+}
+
+.navbar h1 {
+    color: white;
+    font-size: 24px;
+}
+
+/* Container – RIGHT & VERTICAL */
+.container {
+    position: fixed;
+    top: 120px;          /* space below navbar */
+    right: 30px;         /* move to right */
+    display: flex;
+    flex-direction: column; /* vertical alignment */
+    gap: 15px;
+}
+
+/* Buttons */
+.btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+/* Button Colors */
+.brown {
+    background-color: brown;
+}
+
+.blue {
+    background-color: #2563eb;
+}
+
+.purple {
+    background-color: #9333ea;
+}
+
+.random {
+    background-color: #4b5563;
+}
